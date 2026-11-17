@@ -1,72 +1,69 @@
 ## Hey 👋, I'm Trần Đoàn Xuân Thắng!
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thangtranitwork)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C4%91o%C3%A0n-xu%C3%A2n-th%E1%BA%AFng-tr%E1%BA%A7n-441106312)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thangtran.it.work@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1G8xOWCQm1oSlL_8TJnfwB4_neK1ISAnK/view?usp=sharing)
-![Profile Views](https://komarev.com/ghpvc/?username=thangtranitwork&color=blueviolet&style=flat-square&label=Profile+Views)
+<a href='https://github.com/thangtranitwork'><img align='left' alt="github" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" height='18px'/></a>
+<a href='https://linkedin.com/in/đoàn-xuân-thắng-trần-441106312'><img align='left' alt="linkedin" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height='18px'/></a>
 
----
+<br/>
+<br/>
 
-### 👨‍💻 About Me
+I am a backend-focused Software Engineer passionate about designing scalable distributed systems, microservices architectures, and high-performance platforms.  
+Currently, I am working with **Golang, gRPC, PostgreSQL, Redis, and Event-Driven Systems**, while also building offline-first mobile and AI-powered applications 🚀
 
-I am a **Backend Developer** with a strong focus on building scalable systems and microservices architectures.  
-Currently working with **Golang, gRPC, and Distributed Systems**, while continuously exploring new technologies to improve system performance, security, and reliability 🚀
+<br/>
+<br/>
 
-- 🔭 **Current Work:** Building Golang Microservices & DevOps System Tools
-- 🌱 **Currently Learning:** gRPC, Apache Kafka, Distributed Systems, System Design
-- 💬 **Ask me about:** Backend Architecture, Go, Microservices, Event-Driven Systems, DevOps Tools
-- 📫 **Contact:** [thangtran.it.work@gmail.com](mailto:thangtran.it.work@gmail.com)
+<img align="right" alt="GIF" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif" width="360px"/>
 
----
+### 🧐 More About Me:
+
+- 🔭 &nbsp; I’m currently working on **[Deployment & Monitoring Services System](https://github.com/thangtranitwork/deployment-and-monitoring-services-system)**, **[Social Network Microservices](https://github.com/thangtranitwork/social-network-micro-services-go)** & **[MultiWallet](https://github.com/thangtranitwork/multi-wallet-management)**
+- 🌱 &nbsp; I’m currently exploring **Distributed Systems, Kafka, Database Optimization & Multimodal AI**
+- 💬 &nbsp; Ask me about **Backend, Microservices, System Design, Go, React Native**
+- 📫 &nbsp; Reach me at **thangtran.it.work@gmail.com**
+- 🌐 &nbsp; Portfolio: **[thangtranitwork.github.io/portfolio](https://thangtranitwork.github.io/portfolio/)**
+- 📝 &nbsp; Checkout my [Resume](https://drive.google.com/file/d/1G8xOWCQm1oSlL_8TJnfwB4_neK1ISAnK/view?usp=sharing)
+
+<br>
 
 ### 🚀 Featured Projects
 
-#### 🌐 1. [Social Network Microservices (Golang)](https://github.com/thangtranitwork/social-network-micro-services-go)
-A full-stack, event-driven social network system powered by **13 Golang Microservices**, gRPC inter-service communication, polyglot persistence, and real-time WebRTC/WebSocket calling.
+#### 1. [Deployment & Monitoring Services System](https://github.com/thangtranitwork/deployment-and-monitoring-services-system)
+A centralized DevOps & automation hub that eliminates manually SSHing into multiple servers to pull code, switch branches, rebuild services, and inspect logs across environments.
+- **Tech Stack:** `Go` `React` `TypeScript` `Tailwind CSS` `Web Terminal` `Gemini AI Agent` `Git` `OpenVPN`
+- **Key Features:** Batch multi-service deployment with live build progress & log streaming, in-browser Web Terminal with saved command shortcuts, one-click Git branch switching & code diff review, integrated OpenVPN management, and an AI Voice/Text Assistant for triggering deployments and monitoring live CPU, memory, and uptime.
 
-- ⚡ **13 Microservices Architecture:** API Gateway, Auth, User, Post, Chat, Notification, FCM, File, Admin, Search, Story, AI & Recommendation Service.
-- ⚡ **Communication & Streaming:** `gRPC` + `Protobuf` for low-latency RPC, `Apache Kafka` for event-driven messaging, `WebSocket & WebRTC` for real-time chat & video calling.
-- ⚡ **Polyglot Persistence:** `PostgreSQL`, `Neo4j` (Graph DB for social connections), `Redis` (caching & session), `MongoDB` (chat history), and `MinIO` (object storage).
-- ⚡ **DevOps & Observability:** Smart GitHub Actions CI/CD (diff-based service compilation & deployment), Docker Compose, Nginx, Log Streamer & System Health Dashboards.
+#### 2. [Social Network Microservices](https://github.com/thangtranitwork/social-network-micro-services-go)
+A Go-based social network platform built as independently deployable microservices with a Next.js web client, adopting the **Database-per-Service** pattern.
+- **Tech Stack:** `Go` `gRPC` `Protobuf` `PostgreSQL` `Neo4j` `MongoDB` `Redis` `Kafka` `MinIO` `Next.js` `Docker` `GitHub Actions`
+- **Key Features:** API Gateway (JWT validation, rate limiting, reverse proxy), Neo4j graph recommendations (*People You May Know* & personalized newsfeed ranking), Redis GEO *People Nearby*, real-time WebSocket chat & WebRTC signaling, presigned MinIO media uploads, FCM push notifications, and Kafka event/telemetry pipelines.
 
-#### 🛠️ 2. [Deployment & Monitoring Services System](https://github.com/thangtranitwork/deployment-and-monitoring-services-system)
-An enterprise-grade DevOps platform & developer control center built with **Golang Backend & React SPA**, featuring parallel multi-service deployments, real-time server telemetry, Git workspace management, and developer utility suites.
+#### 3. [MultiWallet — Personal Finance Management](https://github.com/thangtranitwork/multi-wallet-management)
+An **Offline-First** mobile application for personal finance, multi-source wallet tracking, credit card billing cycles, installments, and debt management with a Neo-Brutalist UI.
+- **Tech Stack:** `React Native (Expo SDK 57)` `TypeScript` `Expo SQLite` `Gemini 2.0 Flash Vision` `Android Home Widget`
+- **Key Features:** Multi-account & credit card installment engine, dynamic **NAPAS-standard VietQR** generation with consolidated debt invoicing, flexible bill splitting, Gemini AI receipt OCR & conversational financial copilot, salted PIN/biometrics, and optional Google Drive backup.
 
-- ⚡ **Parallel Multi-Deploy Matrix:** Concurrent multi-service compilation and deployment with real-time log streaming and retry matrix.
-- ⚡ **Real-Time Server Monitoring:** Live CPU, Memory, Uptime, and Port bindings telemetry via Server-Sent Events (SSE).
-- ⚡ **Git Workspace & Staging Control:** Branch compare, staging auto-sync, line-by-line diff inspector, and VS-Code-like commit panel.
-- ⚡ **Developer Utility Suite (IDS Tools):** 13 integrated tools including JWT Decoder/Signer, 100% Read-Only SQL Mutation Preview Engine, cURL Runner, and Bcrypt Validator.
+<br>
 
----
+### 🔨 Languages and Tools:
 
-### 🔨 Languages and Tools
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,java,cs,dotnet,spring,kafka,redis,mongodb,postgres,sqlite,docker,nginx,linux,git,postman,js,ts,react,nextjs,html,css,tailwind&theme=dark&perline=11" />
-  </a>
+<p align="left">
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=go,java,ts,js,py,cs,dotnet,spring,react,nextjs,tailwind,postgres,mysql,sqlite,mongodb,redis,kafka,rabbitmq,docker,nginx,linux,git,githubactions,firebase,postman,html,css" /></a>
 </p>
 
----
+<br>
 
-### 🛠️ Highlights & Expertise
+### 📊 Github Stats
 
-- ⚡ **Microservices:** Building high-performance microservices with **Go + gRPC**
-- ⚡ **Event-Driven Architecture:** Asynchronous messaging & streaming with **Apache Kafka**
-- ⚡ **Caching & Queues:** High-throughput caching and job management with **Redis**
-- ⚡ **DevOps & Infrastructure:** Automated deployment, CI/CD pipelines, containerization with **Docker** & reverse proxy with **Nginx**
-- ⚡ **System Design:** Designing scalable, fault-tolerant backend infrastructures
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thangtranitwork&theme=default)
+![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=thangtranitwork&theme=default)
+![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=thangtranitwork&theme=default)
 
----
+<br>
 
-### 📊 GitHub Statistics
+### 🛠️ Highlight
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thangtranitwork&show_icons=true&theme=tokyonight&count_private=true" height="175" alt="stats card" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thangtranitwork&layout=compact&theme=tokyonight&hide=html,css" height="175" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thangtranitwork&theme=github_dark" alt="profile details" />
-</p>
+- ⚡ Building **Microservices with Go + gRPC + Protobuf**
+- ⚡ Designing **Event-driven & real-time architectures (Kafka, RabbitMQ, WebSocket, WebRTC)**
+- ⚡ Working with **PostgreSQL, Neo4j, MongoDB & Redis (caching, GEO, distributed locking)**
+- ⚡ Crafting **Offline-first mobile apps with React Native + SQLite + Gemini Vision AI**
+- ⚡ Automating deployments with **Docker, Nginx & GitHub Actions CI/CD**
