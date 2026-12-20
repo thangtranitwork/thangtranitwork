@@ -37,7 +37,7 @@
 
 <p align="center">
 <a href="https://thangtranitwork.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><img src="profile/cards/link-portfolio-light.svg" width="19%" alt="Portfolio"></picture></a>
-<a href="https://drive.google.com/file/d/1G8xOWCQm1oSlL_8TJnfwB4_neK1ISAnK/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-resume-dark.svg"><img src="profile/cards/link-resume-light.svg" width="19%" alt="Resume"></picture></a>
+<a href="https://thangtranitwork.github.io/portfolio/cv.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-resume-dark.svg"><img src="profile/cards/link-resume-light.svg" width="19%" alt="Resume"></picture></a>
 <a href="https://github.com/thangtranitwork"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="19%" alt="GitHub"></picture></a>
 <a href="https://linkedin.com/in/đoàn-xuân-thắng-trần-441106312"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="19%" alt="LinkedIn"></picture></a>
 <a href="mailto:thangtran.it.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="19%" alt="Email"></picture></a>
