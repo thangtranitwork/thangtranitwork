@@ -1,0 +1,56 @@
+{
+  "username": "thangtranitwork",
+  "name": "THANG TRAN",
+  "role": "Backend Software Engineer building scalable distributed systems",
+  "location": "Viet Nam",
+  "accent": "#0EA5E9",
+  "photo": { "file": "profile/photo.png", "crop": { "x": 190, "y": 120, "size": 980 } },
+  "about": [
+    { "message": "build: deployment & monitoring services hub", "date": "current" },
+    { "message": "learn: distributed systems, Kafka & multimodal AI", "date": "this week" },
+    { "message": "ship: social-network microservices & MultiWallet", "date": "recent" },
+    { "message": "focus: Go, gRPC, PostgreSQL, Redis & Spring Boot", "date": "stack" }
+  ],
+  "stack": [
+    "Go", "Java", "TypeScript", "JavaScript",
+    "Python", "Spring Boot", "React", "Next.js",
+    "PostgreSQL", "MySQL", "MongoDB", "Neo4j",
+    "Redis", "Kafka", "RabbitMQ", "Docker"
+  ],
+  "projects": [
+    {
+      "name": "deployment-and-monitoring-services-system",
+      "url": "https://github.com/thangtranitwork/deployment-and-monitoring-services-system",
+      "description": "Centralized DevOps hub for multi-service deploys, live logs, Web Terminal, and AI assistant.",
+      "language": "Go / TypeScript",
+      "tags": ["Go", "TypeScript", "Web Terminal"]
+    },
+    {
+      "name": "social-network-micro-services-go",
+      "url": "https://github.com/thangtranitwork/social-network-micro-services-go",
+      "description": "Go microservices social platform with gRPC, Neo4j graph, Redis GEO, Kafka, and WebSocket chat.",
+      "language": "Go",
+      "tags": ["gRPC", "Kafka", "Neo4j"]
+    },
+    {
+      "name": "multi-wallet-management",
+      "url": "https://github.com/thangtranitwork/multi-wallet-management",
+      "description": "Offline-first finance app with multi-wallets, VietQR invoicing, credit cycles, and Gemini OCR.",
+      "language": "TypeScript",
+      "tags": ["React Native", "SQLite", "Gemini AI"]
+    },
+    {
+      "name": "api-stu-e-elearning",
+      "url": "https://github.com/thangtranitwork/api-stu-e-elearning",
+      "description": "E-learning REST & WebSocket API with JWT, OAuth2, VNPay checkout, quizzes, and real-time chat.",
+      "language": "Java",
+      "tags": ["Spring Boot", "STOMP", "VNPay"]
+    }
+  ],
+  "links": {
+    "portfolio": "https://thangtranitwork.github.io/portfolio/",
+    "github": "https://github.com/thangtranitwork",
+    "linkedin": "https://linkedin.com/in/đoàn-xuân-thắng-trần-441106312",
+    "email": "thangtran.it.work@gmail.com"
+  }
+}
