@@ -43,6 +43,8 @@ const { user } = await gql(
 let repos = 0;
 let stars = 0;
 const languages = {};
+const projectMeta = {};
+let latestActivity = null;
 for (let cursor = null, more = true; more; ) {
   const data = await gql(
     `query($login: String!, $cursor: String) {
@@ -50,7 +52,22 @@ for (let cursor = null, more = true; more; ) {
         repositories(first: 100, after: $cursor, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
           totalCount
           pageInfo { hasNextPage endCursor }
-          nodes { stargazerCount languages(first: 20) { edges { size node { name } } } }
+          nodes {
+            name
+            pushedAt
+            stargazerCount
+            forkCount
+            languages(first: 20) { edges { size node { name } } }
+            defaultBranchRef {
+              target {
+                ... on Commit {
+                  history(first: 1) {
+                    nodes { messageHeadline committedDate }
+                  }
+                }
+              }
+            }
+          }
         }
       }
     }`,
@@ -60,7 +77,16 @@ for (let cursor = null, more = true; more; ) {
   repos = page.totalCount;
   for (const repo of page.nodes) {
     stars += repo.stargazerCount;
+    projectMeta[repo.name] = { stars: repo.stargazerCount, forks: repo.forkCount };
     for (const { size, node } of repo.languages.edges) languages[node.name] = (languages[node.name] ?? 0) + size;
+    const headCommit = repo.defaultBranchRef?.target?.history?.nodes?.[0];
+    if (repo.name !== username && headCommit && (!latestActivity || headCommit.committedDate > latestActivity.date)) {
+      latestActivity = {
+        repo: repo.name,
+        message: headCommit.messageHeadline,
+        date: headCommit.committedDate,
+      };
+    }
   }
   more = page.pageInfo.hasNextPage;
   cursor = page.pageInfo.endCursor;
@@ -90,6 +116,8 @@ const out = {
     followers: user.followers.totalCount,
   },
   languages,
+  projectMeta,
+  latestActivity,
   total: calendar.totalContributions,
   weeks: calendar.weeks.map((w) =>
     w.contributionDays.map((d) => ({

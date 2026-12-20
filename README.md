@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 708 commits, 23 PRs, 3 issues, 14 stars, 22 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 30%, TypeScript 22%, JavaScript 19%, Go 12%, Java 7%, Other 10%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats (sample data): 1,234 commits, 87 PRs, 23 issues, 156 stars, 42 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages (sample data): TypeScript 38%, JavaScript 24%, Python 18%, HTML 9%, Java 6%, Other 5%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="364 contributions, current streak 1 day, longest streak 5 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data: 1,214 contributions, current streak 1 day, longest streak 14 days"></picture>
 </p>
 
 <p align="center">
@@ -36,10 +36,11 @@
 </p>
 
 <p align="center">
-<a href="https://thangtranitwork.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><img src="profile/cards/link-portfolio-light.svg" width="23%" alt="Portfolio"></picture></a>
-<a href="https://github.com/thangtranitwork"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
-<a href="https://linkedin.com/in/đoàn-xuân-thắng-trần-441106312"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
-<a href="mailto:thangtran.it.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="23%" alt="Email"></picture></a>
+<a href="https://thangtranitwork.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><img src="profile/cards/link-portfolio-light.svg" width="19%" alt="Portfolio"></picture></a>
+<a href="https://drive.google.com/file/d/1G8xOWCQm1oSlL_8TJnfwB4_neK1ISAnK/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-resume-dark.svg"><img src="profile/cards/link-resume-light.svg" width="19%" alt="Resume"></picture></a>
+<a href="https://github.com/thangtranitwork"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="19%" alt="GitHub"></picture></a>
+<a href="https://linkedin.com/in/đoàn-xuân-thắng-trần-441106312"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="19%" alt="LinkedIn"></picture></a>
+<a href="mailto:thangtran.it.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><img src="profile/cards/link-email-light.svg" width="19%" alt="Email"></picture></a>
 </p>
 
 <p align="center">

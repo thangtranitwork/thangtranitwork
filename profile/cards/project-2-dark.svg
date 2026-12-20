@@ -11,15 +11,15 @@ text{font-family:M,monospace;white-space:pre;font-variant-ligatures:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs></defs>
-<rect x="1" y="1" width="628" height="248" rx="18" fill="#0A1214" stroke="#1A292E" stroke-width="2"/>
-<rect x="28" y="30" width="16" height="16" rx="3" fill="#14A1E1" class="a pop" style="animation-delay:0s"/>
-<text x="56" y="46" font-size="26" font-weight="700" fill="#ECEFFB" text-anchor="start" class="a fade" style="animation-delay:0.2s">social-network-micro-services-go</text>
-<text x="28" y="92" font-size="20" font-weight="400" fill="#8B9BA9" text-anchor="start" class="a fade" style="animation-delay:0.5s">Go microservices social platform with gRPC,</text>
-<text x="28" y="122" font-size="20" font-weight="400" fill="#8B9BA9" text-anchor="start" class="a fade" style="animation-delay:0.75s">Neo4j graph, Redis GEO, Kafka, and WebSocket</text>
-<text x="28" y="152" font-size="20" font-weight="400" fill="#8B9BA9" text-anchor="start" class="a fade" style="animation-delay:1s">chat.</text>
-<g class="a pop" style="animation-delay:1.3s"><rect x="28" y="172" width="62.8" height="30" rx="6" fill="#0F1C24"/><text x="59.4" y="193" font-size="17" font-weight="400" fill="#ECEFFB" text-anchor="middle">gRPC</text></g>
-<g class="a pop" style="animation-delay:1.5s"><rect x="100.8" y="172" width="73" height="30" rx="6" fill="#0F1C24"/><text x="137.3" y="193" font-size="17" font-weight="400" fill="#ECEFFB" text-anchor="middle">Kafka</text></g>
-<g class="a pop" style="animation-delay:1.7s"><rect x="183.8" y="172" width="73" height="30" rx="6" fill="#0F1C24"/><text x="220.3" y="193" font-size="17" font-weight="400" fill="#ECEFFB" text-anchor="middle">Neo4j</text></g>
+<rect x="1" y="1" width="628" height="248" rx="18" fill="#081018" stroke="#172E42" stroke-width="2"/>
+<rect x="28" y="30" width="16" height="16" rx="3" fill="#0EA5E9" class="a pop" style="animation-delay:0s"/>
+<text x="56" y="46" font-size="26" font-weight="700" fill="#EAF4FC" text-anchor="start" class="a fade" style="animation-delay:0.2s">social-network-micro-services-go</text>
+<text x="28" y="92" font-size="20" font-weight="400" fill="#7FA3BE" text-anchor="start" class="a fade" style="animation-delay:0.5s">Go microservices social platform with gRPC,</text>
+<text x="28" y="122" font-size="20" font-weight="400" fill="#7FA3BE" text-anchor="start" class="a fade" style="animation-delay:0.75s">Neo4j graph, Redis GEO, Kafka, and WebSocket</text>
+<text x="28" y="152" font-size="20" font-weight="400" fill="#7FA3BE" text-anchor="start" class="a fade" style="animation-delay:1s">chat.</text>
+<g class="a pop" style="animation-delay:1.3s"><rect x="28" y="172" width="62.8" height="30" rx="6" fill="#112233"/><text x="59.4" y="193" font-size="17" font-weight="400" fill="#EAF4FC" text-anchor="middle">gRPC</text></g>
+<g class="a pop" style="animation-delay:1.5s"><rect x="100.8" y="172" width="73" height="30" rx="6" fill="#112233"/><text x="137.3" y="193" font-size="17" font-weight="400" fill="#EAF4FC" text-anchor="middle">Kafka</text></g>
+<g class="a pop" style="animation-delay:1.7s"><rect x="183.8" y="172" width="73" height="30" rx="6" fill="#112233"/><text x="220.3" y="193" font-size="17" font-weight="400" fill="#EAF4FC" text-anchor="middle">Neo4j</text></g>
 <rect x="28" y="218" width="14" height="14" rx="3" fill="#00ADD8" class="a pop" style="animation-delay:1.9s"/>
-<text x="52" y="231" font-size="18" font-weight="400" fill="#ECEFFB" text-anchor="start" class="a fade" style="animation-delay:2s">Go</text>
+<text x="52" y="231" font-size="18" font-weight="400" fill="#EAF4FC" text-anchor="start" class="a fade" style="animation-delay:2s">Go</text>
 </svg>
