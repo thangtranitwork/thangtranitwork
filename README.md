@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: build: deployment &#38; monitoring services hub (current); learn: distributed systems, Kafka &#38; multimodal AI (this week); ship: social-network microservices &#38; MultiWallet (recent); focus: Go, gRPC, PostgreSQL, Redis &#38; Spring Boot (stack)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: multi-wallet-management: fix: [main] bump version to 1.4.0(2), fix debt offset FK crash &#38; Debt… (2d ago); learn: distributed systems, Kafka &#38; multimodal AI (this week); ship: social-network microservices &#38; MultiWallet (recent); focus: Go, gRPC, PostgreSQL, Redis &#38; Spring Boot (stack)"></picture>
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats (sample data): 1,234 commits, 87 PRs, 23 issues, 156 stars, 42 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages (sample data): TypeScript 38%, JavaScript 24%, Python 18%, HTML 9%, Java 6%, Other 5%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 709 commits, 23 PRs, 3 issues, 14 stars, 22 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 30%, TypeScript 22%, JavaScript 19%, Go 12%, Java 7%, Other 10%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data: 1,214 contributions, current streak 1 day, longest streak 14 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="365 contributions, current streak 1 day, longest streak 5 days"></picture>
 </p>
 
 <p align="center">
