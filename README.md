@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: multi-wallet-management: style(web): [main] switch to soft pastel UI, simplify BYOK login &#38; ex… (3d ago); learn: distributed systems, Kafka &#38; multimodal AI (this week); ship: social-network microservices &#38; MultiWallet (recent); focus: Go, gRPC, PostgreSQL, Redis &#38; Spring Boot (stack)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: multi-wallet-management: style(web): [main] switch to soft pastel UI, simplify BYOK login &#38; ex… (4d ago); learn: distributed systems, Kafka &#38; multimodal AI (this week); ship: social-network microservices &#38; MultiWallet (recent); focus: Go, gRPC, PostgreSQL, Redis &#38; Spring Boot (stack)"></picture>
 </p>
 
 <p align="center">
