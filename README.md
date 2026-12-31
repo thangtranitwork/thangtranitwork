@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: multi-wallet-management: style(web): [main] switch to soft pastel UI, simplify BYOK login &#38; ex… (8d ago); learn: distributed systems, Kafka &#38; multimodal AI (this week); ship: social-network microservices &#38; MultiWallet (recent); focus: Go, gRPC, PostgreSQL, Redis &#38; Spring Boot (stack)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: multi-wallet-management: style(web): [main] switch to soft pastel UI, simplify BYOK login &#38; ex… (9d ago); learn: distributed systems, Kafka &#38; multimodal AI (this week); ship: social-network microservices &#38; MultiWallet (recent); focus: Go, gRPC, PostgreSQL, Redis &#38; Spring Boot (stack)"></picture>
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 716 commits, 23 PRs, 3 issues, 14 stars, 22 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 715 commits, 23 PRs, 3 issues, 14 stars, 22 repos"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: C# 29%, TypeScript 24%, JavaScript 19%, Go 12%, Java 6%, Other 10%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="372 contributions, current streak 0 days, longest streak 5 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="371 contributions, current streak 0 days, longest streak 5 days"></picture>
 </p>
 
 <p align="center">
